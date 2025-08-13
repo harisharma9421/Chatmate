@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "102869985399",
+    "project_id": "chatmate-final-messenger",
+    "storage_bucket": "chatmate-final-messenger.appspot.com"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:102869985399:android:b18ea1184abdbc2054fe72",
+        "android_client_info": {
+          "package_name": "com.example.chatmate"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyA_RpZqjPRPfOc18CYsGLjblvVP2CqfiUo"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
